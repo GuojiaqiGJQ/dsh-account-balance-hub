@@ -1,0 +1,70 @@
+{
+  "name": "dsh-account-balance-hub",
+  "version": "1.1.0",
+  "description": "Account balances, plan quotas, official DeepSeek peak/off-peak token pricing, and auto-synced prices from DeepSeek and models.dev — right above the DSH user bar.",
+  "license": "MIT",
+  "author": "Guo Jiaqi (https://github.com/GuojiaqiGJQ)",
+  "homepage": "https://github.com/GuojiaqiGJQ/dsh-account-balance-hub#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GuojiaqiGJQ/dsh-account-balance-hub.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GuojiaqiGJQ/dsh-account-balance-hub/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek",
+    "deepseek-harness",
+    "account-balance",
+    "balance",
+    "quota",
+    "token-pricing",
+    "kimi",
+    "minimax",
+    "models.dev"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "extended-providers.js",
+    "price-sync.js",
+    "accounts.js",
+    "pricing.js",
+    "proxy.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "THIRD_PARTY_NOTICES.md",
+    "THIRD_PARTY_LICENSE.txt"
+  ],
+  "scripts": {
+    "test": "node --test tests/balance.test.mjs tests/providers-prices.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-alpha.1"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

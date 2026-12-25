@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Account balance",
+    "description": "Adds an Account balance entry to the left sidebar and shows the selected model provider's balance or remaining quota above the user bar. It follows your configured DeepSeek, Kimi, MiniMax, and other models automatically. The panel also offers a directory of 20 providers with in-panel query-key setup, without changing the conversation model. DeepSeek models show the official peak/off-peak schedule; token rates are refreshed in the background from DeepSeek's official pricing page and models.dev with the date and source shown. Credentials are used only in the DSH Host and API keys are never sent to the browser."
+  }
+}
